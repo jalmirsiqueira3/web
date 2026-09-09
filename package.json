@@ -5,6 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
+    "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "db:setup": "node ./database/tables.js",
     "db:seed": "node ./database/seed.generos.js && node ./database/seed.filmes.js && node ./database/seed.usuarios.js && node ./database/seed.avaliacoes.js"

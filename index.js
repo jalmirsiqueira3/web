@@ -12,6 +12,6 @@ app.use(express.urlencoded({extended: true}))
 app.use(filmesRouter)
 app.use(usuariosRouter)
 
-app.listen(55555, () => {
-    console.log("Servidor iniciado na porta 55555");
+app.listen(process.env.PORT || 55555, () => {
+  console.log("Servidor iniciado");
 });
